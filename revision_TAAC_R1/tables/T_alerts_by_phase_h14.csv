@@ -1,0 +1,26 @@
+model,phase,days,obs_drought_frac,alert_frac,POD
+Persistence,pre-onset (14 d),882,0.02,0.26,0.8
+Persistence,onset (first 7 d),441,0.86,0.17,0.18
+Persistence,persisting,2072,0.92,0.83,0.83
+Persistence,recovery (14 d after),706,0.01,0.84,1.0
+Persistence,none,13129,0.01,0.05,0.04
+RandomForest,pre-onset (14 d),882,0.02,0.32,0.93
+RandomForest,onset (first 7 d),441,0.86,0.51,0.5
+RandomForest,persisting,2072,0.92,0.85,0.86
+RandomForest,recovery (14 d after),706,0.01,0.75,0.6
+RandomForest,none,13129,0.01,0.1,0.43
+TCN,pre-onset (14 d),882,0.02,0.28,0.73
+TCN,onset (first 7 d),441,0.86,0.47,0.46
+TCN,persisting,2072,0.92,0.72,0.73
+TCN,recovery (14 d after),706,0.01,0.56,0.0
+TCN,none,13129,0.01,0.06,0.39
+LSTM,pre-onset (14 d),882,0.02,0.25,0.73
+LSTM,onset (first 7 d),441,0.86,0.44,0.41
+LSTM,persisting,2072,0.92,0.75,0.77
+LSTM,recovery (14 d after),706,0.01,0.56,0.0
+LSTM,none,13129,0.01,0.06,0.52
+Transformer,pre-onset (14 d),882,0.02,0.18,0.6
+Transformer,onset (first 7 d),441,0.86,0.36,0.35
+Transformer,persisting,2072,0.92,0.65,0.67
+Transformer,recovery (14 d after),706,0.01,0.48,0.0
+Transformer,none,13129,0.01,0.04,0.24

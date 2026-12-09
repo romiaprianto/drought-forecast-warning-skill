@@ -1,0 +1,61 @@
+{
+ "python": "3.13.16",
+ "tensorflow": "2.21.0",
+ "sklearn": "1.6.1",
+ "numpy": "2.1.3",
+ "pandas": "2.3.3",
+ "scipy": "1.16.3",
+ "gpus": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')]",
+ "runs": [
+  [
+   "power",
+   [
+    "RandomForest"
+   ],
+   14
+  ],
+  [
+   "power",
+   [
+    "RandomForest"
+   ],
+   7
+  ],
+  [
+   "era5",
+   [
+    "RandomForest",
+    "TCN",
+    "LSTM"
+   ],
+   14
+  ],
+  [
+   "bilinear",
+   [
+    "RandomForest",
+    "TCN",
+    "LSTM"
+   ],
+   14
+  ],
+  [
+   "era5",
+   [
+    "RandomForest",
+    "TCN",
+    "LSTM"
+   ],
+   7
+  ],
+  [
+   "bilinear",
+   [
+    "RandomForest",
+    "TCN",
+    "LSTM"
+   ],
+   7
+  ]
+ ]
+}

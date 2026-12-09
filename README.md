@@ -1,8 +1,13 @@
 # Drought forecast skill versus warning skill — code, data and results
 
-This repository accompanies two versions of the work.
+This repository accompanies several versions of the work.
 
-* **Current (v1.2.0, REV6):** *Persistence wins on days, calibrated machine-learning forecasts anticipate more drought
+* **Current (v1.3.0, revision for *Theoretical and Applied Climatology*):** *Machine-learning forecasts catch more
+  drought-onset episodes than persistence at a 14-day lead in Nusa Tenggara, Indonesia, but most of their watches are
+  false alarms*. The pipeline and the archived forecasts are those of v1.2.0 (REV6); `revision_TAAC_R1/` adds the
+  analyses made in response to the reviewers: sensitivity runs with bilinearly interpolated and ERA5-Land inputs, the
+  comparison with NOAA GSOD stations, and every table of the revision (see `revision_TAAC_R1/README.md`).
+* **v1.2.0 (REV6):** *Persistence wins on days, calibrated machine-learning forecasts anticipate more drought
   onsets: verifying data-driven drought warnings in eastern Indonesia* (submitted to *Natural Hazards*). Pipeline:
   `code/tcn_drought_rev6.py` (see `code/CHANGES_REV6.md`); GPU runs: `notebooks/rev6_run1_indomain_kaggle.ipynb` and
   `notebooks/rev6_run2_transfer_kaggle.ipynb`; results: `results_rev6/` and `results_rev6_transfer/`; every table and

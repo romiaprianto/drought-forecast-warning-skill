@@ -1,10 +1,10 @@
 {
-  "title": "Drought forecast skill versus warning skill: code, data and results (REV6)",
+  "title": "Drought forecast skill versus warning skill: code, data and results (REV6 and TAAC revision)",
   "upload_type": "software",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "language": "eng",
   "license": "mit",
-  "description": "<p>Companion archive for the article <em>Persistence wins on days, calibrated machine-learning forecasts anticipate more drought onsets: verifying data-driven drought warnings in eastern Indonesia</em> (submitted to Natural Hazards). It contains the forecasting and verification pipeline (REV6: out-of-sample post-processing, onset and episode verification, block-bootstrap uncertainty), daily NASA POWER input data for ten grid cells across the Nusa Tenggara dry-season gradient (Indonesia), the daily forecasts and verification results of the in-domain and leave-one-cell-out transfer experiments, and the scripts in paper_analysis_rev6/ that regenerate every table and figure of the article. Earlier versions (up to 1.1.0) accompanied an earlier manuscript and their material is retained in results/, results_mc/ and paper_analysis/.</p><p>Code is released under the MIT licence; data and results under CC BY 4.0 (see LICENSE-DATA).</p>",
+  "description": "<p>Companion archive for the article <em>Machine-learning forecasts catch more drought-onset episodes than persistence at a 14-day lead in Nusa Tenggara, Indonesia, but most of their watches are false alarms</em> (revised version submitted to Theoretical and Applied Climatology). It contains the forecasting and verification pipeline (REV6: out-of-sample post-processing, onset and episode verification, block-bootstrap uncertainty), daily NASA POWER input data for ten grid cells across the Nusa Tenggara dry-season gradient (Indonesia), the daily forecasts and verification results of the in-domain and leave-one-cell-out transfer experiments, and the scripts in paper_analysis_rev6/ that regenerate the tables and figures of the original submission. Version 1.3.0 adds revision_TAAC_R1/: sensitivity runs with bilinearly interpolated NASA POWER inputs and with ERA5-Land inputs and targets (contains modified Copernicus Climate Change Service information 2026), a comparison with NOAA GSOD station records, and all tables and scripts of the revision. Earlier versions (up to 1.1.0) accompanied an earlier manuscript and their material is retained in results/, results_mc/ and paper_analysis/.</p><p>Code is released under the MIT licence; data and results under CC BY 4.0 (see LICENSE-DATA).</p>",
   "creators": [
     {
       "name": "Aprianto, Romi",
@@ -33,6 +33,8 @@
     "machine learning",
     "persistence benchmark",
     "drought onset",
-    "post-processing"
+    "post-processing",
+    "Nusa Tenggara",
+    "ERA5-Land"
   ]
 }

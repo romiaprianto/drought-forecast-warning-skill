@@ -1,0 +1,17 @@
+by,level,model,obs_onsets,hits,false,pers_hits,pers_false,dCSI,lo,hi
+season,DJF,RandomForest,16,6,16,0,17,0.188,0.103,0.25
+season,DJF,TCN,16,9,14,0,17,0.3,0.194,0.409
+season,DJF,LSTM,16,5,15,0,17,0.161,0.065,0.258
+season,DJF,Transformer,16,4,23,0,17,0.103,0.025,0.184
+season,MAM,RandomForest,20,12,23,1,22,0.255,0.16,0.343
+season,MAM,TCN,20,12,18,1,22,0.292,0.171,0.438
+season,MAM,LSTM,20,14,21,1,22,0.318,0.204,0.427
+season,MAM,Transformer,20,11,25,1,22,0.221,0.131,0.326
+season,JJA,RandomForest,19,8,28,2,19,0.118,-0.013,0.298
+season,JJA,TCN,19,6,23,2,19,0.09,-0.045,0.219
+season,JJA,LSTM,19,7,11,2,19,0.181,0.039,0.322
+season,JJA,Transformer,19,4,8,2,19,0.096,0.013,0.19
+season,SON,RandomForest,8,1,15,1,25,0.013,0.0,0.043
+season,SON,TCN,8,1,18,1,25,0.008,0.0,0.027
+season,SON,LSTM,8,1,21,1,25,0.004,-0.005,0.022
+season,SON,Transformer,8,3,16,1,25,0.095,0.0,0.222
